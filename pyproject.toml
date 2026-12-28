@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cerebro-seo-audit"
+version = "0.1.0"
+description = "Read-only multilingual SEO audit CLI for sitemaps and static sites"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Daniel Constante (Cerebro Híbrido)"}]
+dependencies = []
+
+[project.scripts]
+cerebro-seo-audit = "cerebro_seo_audit.cli:main"
+
+[project.urls]
+Homepage = "https://cerebrohibrido.com"
+
+[tool.setuptools.packages.find]
+include = ["cerebro_seo_audit*"]
