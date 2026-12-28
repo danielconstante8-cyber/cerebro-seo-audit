@@ -104,3 +104,11 @@ The reusable skill is included at `skills/cerebro-seo-audit/SKILL.md`. Copy that
 ## License
 
 MIT © 2026 Daniel Constante (Cerebro Híbrido).
+
+## Related open-source tools
+
+- [Cerebro Subtitle QA](https://github.com/danielconstante8-cyber/cerebro-subtitle-qa) — Check SRT/WebVTT timing and structure without editing captions.
+- [Cerebro Video Preflight](https://github.com/danielconstante8-cyber/cerebro-video-preflight) — Check local media framing, codec, audio and optional full video decoding.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Inspect PDF extractability and possible scans locally; no OCR.
+
+More resources for creators: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).

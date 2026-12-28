@@ -71,3 +71,11 @@ python3 -B -m unittest discover -s tests -v
 Los casos son sintéticos y la red se simula. La skill reutilizable está en `skills/cerebro-seo-audit/SKILL.md`: cópiala a la carpeta de skills de tu agente y deja el CLI disponible en PATH o indica la ubicación del proyecto.
 
 Licencia MIT © 2026 Daniel Constante (Cerebro Híbrido).
+
+## Herramientas de código abierto relacionadas
+
+- [Cerebro Subtitle QA](https://github.com/danielconstante8-cyber/cerebro-subtitle-qa) — Revisa estructura y tiempos de SRT/WebVTT sin modificar subtítulos.
+- [Cerebro Video Preflight](https://github.com/danielconstante8-cyber/cerebro-video-preflight) — Revisa encuadre, códec, audio y decodificación opcional de video local.
+- [Cerebro PDF Check](https://github.com/danielconstante8-cyber/cerebro-pdf-check) — Revisa texto extraíble y posibles escaneos de PDF local; no realiza OCR.
+
+Más recursos para creadores: [Cerebro Híbrido](https://cerebrohibrido.com/recursos/creadores/).
